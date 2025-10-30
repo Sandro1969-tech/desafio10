@@ -1,0 +1,146 @@
+/*
+#c5ebd6
+#83e1ad
+#3ddc84
+#2fa866
+#1a5c37
+#063d1e
+
+*/
+
+
+:root {
+    
+    --color-background: #c5ebd6;
+    --color-light-green: #83e1ad;
+    --color-green: #3ddc84;
+    --color-dark-green: #2fa866;
+    --color-darker-green: #1a5c37;
+    --color-darkest-green: #063d1e;
+    --fonte-padrao: Arial, Helvetica, sans-serif;
+    --fonte-destaque: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    --fonte-android: 'Roboto', sans-serif;
+}
+
+body {
+    background-color:#83e1ad;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+
+ header > h1 {
+    background-image: linear-gradient(to right, #032512, #03ad4f);
+    font-size: 40px;
+color:white;
+font-family: var(--fonte-android: 'Roboto', sans-serif);
+padding: 20px;
+box-shadow: #063f1f 2px 2px 2px;
+text-align: center;
+
+}
+header p {
+    background-color: yellow;
+    color: black ;
+    font-size: 25px;
+    font-weight: bold 800;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    padding: 10px;
+    box-shadow: #063f1f 2px 2px 5px;
+    text-align: center;
+
+}
+
+nav a {
+background-color: yellow;    
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: #063f1f 2px 2px 5px;
+    transition-duration: 0.5s;
+}
+nav a:hover {
+    background-color: var(--color-darkest-green);
+    color: white;
+    font-weight: bold;
+}
+
+main {
+    min-width: 300px;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0px 0px 10px #0000006a;
+    margin: bottom: 30px;
+    border-radius: 8px;
+    text-align: center;
+
+}
+
+main strong {
+    color: #04ec68;
+    font-weight: bold;
+}
+main h1 {
+    color: #063d1e;
+    font-family: var(--fonte-android);
+}
+main h2 {
+    color: darkblack;
+font-family: var(--fonte-android);
+
+}
+
+div.video {
+    background-color: #063d1e;
+    margin-bottom: 30px;
+}
+
+aside > ul, li {
+    text-align: left;
+    background-color: #83e1ad;
+    margin-left: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    columns: 2;
+    list-style-type: '\2714';
+    list-style-position:inside; 
+    line-height: 1;
+    box-shadow: #063f1f 2px 2px 5px;
+}
+
+
+footer {
+    background-color: yellow;
+    color: black;
+    font-family: var(--fonte-padrao);
+    text-align: center;
+    padding: 5px;
+}
+
+@media (max-width: 768px) {
+    .menu {
+        display: none;
+    }
+.menu-mobile {
+    display: block;
+}
+.flex {
+    display: flex;
+    flex-wrap: wrap;
+}
+.item {
+    flex: 1 1 300 ;
+}
+.container {
+    width:90%;
+    padding: 2em
+}
+@media (min-width:768px) {
+    .container {
+        width: 100%;
+        padding: 1em ;
+    }
+    
+}
+
